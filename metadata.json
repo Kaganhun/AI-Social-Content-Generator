@@ -1,0 +1,5 @@
+{
+  "name": "AI Social Content Generator",
+  "description": "Generate tailored social media posts and images for multiple platforms from a single idea. Specify a tone and let AI craft content for LinkedIn, Twitter/X, and Instagram, complete with platform-optimized visuals.",
+  "requestFramePermissions": []
+}
