@@ -42,4 +42,4 @@ The AI is trained on best practices for the following networks, ensuring maximum
 For support, feedback, or enterprise inquiries:
 
 *   **Email:** ysfisildak@gmail.com
-*   **Website:** [ [[Placeholder Link to Your Project Website]](https://yusufisildak.com/)](https://yusufisildak.com/)
+*   **Website:**    https://yusufisildak.com/
